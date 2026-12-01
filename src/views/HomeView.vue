@@ -401,7 +401,7 @@ html[data-color-mode="dark"] .home {
 .home__about {
   display: grid;
   gap: 1.5rem;
-  align-items: center;
+  align-items: start;
   padding: 1.5rem;
   border-radius: var(--f-radius-border-radius-large, 0.75rem);
   background-color: var(--fkds-color-background-tertiary);
@@ -411,11 +411,6 @@ html[data-color-mode="dark"] .home {
   .home__about {
     grid-template-columns: minmax(0, 1fr) auto;
   }
-}
-
-.home__about-title {
-  margin: 0 0 0.75rem;
-  font-size: 1.25rem;
 }
 
 .home__about-text p {
